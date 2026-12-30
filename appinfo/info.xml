@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+  - SPDX-FileCopyrightText: 2026 Alex
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>mail_dark_mode_text_fix</id>
+	<name>Mail Dark Mode Text Fix</name>
+	<summary>No more white text on white in emails</summary>
+	<description><![CDATA[Mail shows HTML emails on a white background. If your device uses dark mode, some emails switch to white text and become unreadable. This app always shows emails in their light version.
+
+Requires the Mail app. This is an unofficial add-on. It is not made or supported by the developers of Mail.]]></description>
+	<version>0.1.0</version>
+	<licence>agpl</licence>
+	<author>Alex</author>
+	<namespace>MailDarkModeTextFix</namespace>
+	<category>organization</category>
+	<website>https://github.com/AlxndrJhn/mail_dark_mode_text_fix</website>
+	<bugs>https://github.com/AlxndrJhn/mail_dark_mode_text_fix/issues</bugs>
+	<dependencies>
+		<nextcloud min-version="32" max-version="35"/>
+	</dependencies>
+</info>

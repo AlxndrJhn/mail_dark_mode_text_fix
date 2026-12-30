@@ -1,0 +1,9 @@
+/**
+ * SPDX-FileCopyrightText: 2026 Alex
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+
+/* Mail shows emails on white, so their dark mode styles must not apply */
+.message-frame {
+	color-scheme: light;
+}
